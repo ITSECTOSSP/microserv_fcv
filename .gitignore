@@ -23,3 +23,42 @@ Homestead.json
 Homestead.yaml
 npm-debug.log
 yarn-error.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.backup
+.env.production
+.env.production.local
+.env.local
+
+# Laravel
+.phpunit.result.cache
+/storage/*.key
+/storage/pail
+/vendor
+/public/build
+/public/hot
+/public/storage
+
+# IDE
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+
+# Node
+/node_modules
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# Docker local overrides
+docker-compose.override.yml
+
+# Logs
+*.log
